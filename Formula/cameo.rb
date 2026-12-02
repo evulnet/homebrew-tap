@@ -21,7 +21,7 @@ class Cameo < Formula
   def caveats
     <<~EOS
       Run `cameo` for the launcher, or `cameo play VIDEO` to play one.
-      MatAnyone 2 (optional, cleaner edges) needs Python: run
+      MatAnyone 2 (optional, cleaner edges) is set up from the launcher, or with
         #{opt_libexec}/scripts/setup-matanyone2.sh
     EOS
   end
