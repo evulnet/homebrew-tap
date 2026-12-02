@@ -2,9 +2,9 @@
 class Cameo < Formula
   desc "Play videos as a transparent desktop overlay, with the background removed"
   homepage "https://github.com/evulnet/cameo"
-  url "https://github.com/evulnet/cameo/releases/download/v1.0.0-rc.3/cameo-macos-arm64.tar.gz"
-  version "1.0.0-rc.3"
-  sha256 "09e55a6d2be509a9cfb9b7b4be4c4e6a2bb05cf1e8de6d0866e00bd85bf2612f"
+  url "https://github.com/evulnet/cameo/releases/download/v1.1.0-rc.1/cameo-macos-arm64.tar.gz"
+  version "1.1.0-rc.1"
+  sha256 "af5748fde0730b55a33cae9293bcdf7bd35494776df1c7ec7508c851a543082f"
   license "GPL-3.0-or-later"
 
   depends_on arch: :arm64
